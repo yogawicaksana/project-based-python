@@ -1,0 +1,5 @@
+id,first_name,last_name,email,department,salary
+101,Rachel,Booker,rachel@example.com,Engineering,92000
+102,Laura,Grey,laura@example.com,Marketing,78500
+103,Craig,Johnson,craig@example.com,"Sales, North America",84000
+104,Mary,Jenkins,mary@example.com,Product,95000
