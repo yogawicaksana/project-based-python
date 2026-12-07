@@ -1,1 +1,1 @@
-halo ini adalah readme
+saya menghapus readme1
